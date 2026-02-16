@@ -1,0 +1,5 @@
+2026-02-16 17:39:03,834 - INFO - Browser started successfully
+2026-02-16 17:39:03,835 - INFO - Creating new session
+2026-02-16 17:39:20,311 - INFO - Saved 100 rows to output/quotes_after_login.csv
+2026-02-16 17:39:21,310 - INFO - Browser closed successfully
+2026-02-16 17:39:21,310 - INFO - Scraped 100 quotes
